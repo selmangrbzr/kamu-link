@@ -57,7 +57,7 @@ ALT_POZISYON_ANAHTARLARI = ("pozisyon", "unvan", "kadro", "gorev", "görev")
 
 # Uygulamanın bağlanacağı Supabase. Başka bir sunucuya (ör. kendi barındırdığımız
 # Supabase) geçerken yalnızca bu değişir; uygulama izinli sunucu listesini kendisi denetler.
-API_URL = "https://ohgyrhlngsxaenxsyyml.supabase.co"
+API_URL = "https://api.kamuuygulama.me"
 # Bu build numarasının altındaki sürümler güncelleme ekranına yönlendirilir. 0 = kapalı.
 MIN_BUILD = {"android": 0, "ios": 0}
 MAGAZA = {
